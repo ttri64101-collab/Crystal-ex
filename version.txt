@@ -1,0 +1,11 @@
+{
+    "schema":  1,
+    "product":  "external",
+    "file":  "Crystalvn.exe",
+    "kind":  "exe",
+    "version":  "20261206T153323.1822945Z",
+    "built_utc":  "2026-12-06T15:33:23.1822945Z",
+    "built_local":  "06/12/2026 22:33:23.1822945 +07:00",
+    "sha256":  "07f6ba7f43a6838bda72367b080fd20f2a793e49d9afbeabfcb1ed550f0e8a97",
+    "size":  28585472
+}
