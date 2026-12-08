@@ -3,9 +3,9 @@
     "product":  "external",
     "file":  "Crystalvn.exe",
     "kind":  "exe",
-    "version":  "20261208T103543.2883975Z",
-    "built_utc":  "2026-12-08T10:35:43.2883975Z",
-    "built_local":  "08/12/2026 17:35:43.2883975 +07:00",
-    "sha256":  "3b8c03d8d55ae78ef472c1025204b5808ad5b48db13734344a79ab8df645ac2e",
-    "size":  28595712
+    "version":  "20261208T112556.5452780Z",
+    "built_utc":  "2026-12-08T11:25:56.5452780Z",
+    "built_local":  "08/12/2026 18:25:56.5452780 +07:00",
+    "sha256":  "da0be9b72088a7626bff9555181dc3a59dab8135d7f3f8bceab6a173c05df529",
+    "size":  28597248
 }
