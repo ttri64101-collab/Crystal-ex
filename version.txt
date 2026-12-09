@@ -3,9 +3,9 @@
     "product":  "external",
     "file":  "CRYSTALMODS.exe",
     "kind":  "exe",
-    "version":  "20261208T150703.0171705Z",
-    "built_utc":  "2026-12-08T15:07:03.0171705Z",
-    "built_local":  "08/12/2026 22:07:03.0171705 +07:00",
-    "sha256":  "b363af7e90279bc9aab2ad3c0e99ae77afd0ea86442aa5b478279df65ad9ccaf",
-    "size":  28599296
+    "version":  "20261209T103852.2162014Z",
+    "built_utc":  "2026-12-09T10:38:52.2162014Z",
+    "built_local":  "09/12/2026 17:38:52.2162014 +07:00",
+    "sha256":  "f1ede9cd4316836810e1e58461b93ea19e700be8a136a15adeda4a2f4fc0ce33",
+    "size":  28595200
 }
